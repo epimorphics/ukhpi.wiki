@@ -15,3 +15,25 @@ Registry](https://www.gov.uk/government/organisations/land-registry).
 Code in this repository is open-source under the MIT license. The UKHPI data
 itself is freely available under the terms of the [Open Government
 License](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)
+
+## Table of Contents
+- [Additional Information](https://github.com/epimorphics/ukhpi/wiki/Additional-Information)
+  * [[Coding standards](https://github.com/epimorphics/ukhpi/wiki/Additional-Information#coding-standards)
+  * [Tests](https://github.com/epimorphics/ukhpi/wiki/Additional-Information#tests)
+  * [Runtime Configuration environment variables](https://github.com/epimorphics/ukhpi/wiki/Additional-Information#runtime-configuration-environment-variables)
+  * [Issues](https://github.com/epimorphics/ukhpi/wiki/Additional-Information#issues)
+  * [Deployment](https://github.com/epimorphics/ukhpi/wiki/Additional-Information#deployment)
+    + [entrypoint.sh features](https://github.com/epimorphics/ukhpi/wiki/Additional-Information#entrypointsh-features)
+  * [Rails script tasks](https://github.com/epimorphics/ukhpi/wiki/Additional-Information#rails-script-tasks)
+  * [Prometheus monitoring](https://github.com/epimorphics/ukhpi/wiki/Additional-Information#prometheus-monitoring)
+- [Outline domain model](#outline-domain-model)
+- [Running the app](https://github.com/epimorphics/ukhpi/wiki/Running-the-app)
+  * [Installing dependencies](https://github.com/epimorphics/ukhpi/wiki/Running-the-app#installing-dependencies)
+  * [Running it locally](https://github.com/epimorphics/ukhpi/wiki/Running-the-app#running-it-locally)
+  * [As a Docker image](https://github.com/epimorphics/ukhpi/wiki/Running-the-app#as-a-docker-image)
+  * [Development and Production mode differences](https://github.com/epimorphics/ukhpi/wiki/Running-the-app#development-and-production-mode-differences)
+  * [Running the complete HMLR suite locally](https://github.com/epimorphics/ukhpi/wiki/Running-the-app#running-the-complete-hmlr-suite-locally)
+- [Running the Data API](https://github.com/epimorphics/ukhpi/wiki/Running-the-Data-API)
+  * [Prerequisites](https://github.com/epimorphics/ukhpi/wiki/Running-the-Data-API#prerequisites)
+  * [Running the API](https://github.com/epimorphics/ukhpi/wiki/Running-the-Data-API#running-the-api)
+- [Updating geographies](https://github.com/epimorphics/ukhpi/wiki/Updating-geographies)
