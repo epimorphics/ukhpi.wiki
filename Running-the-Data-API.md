@@ -1,6 +1,4 @@
-## Running the data API locally
-
-### Prerequisites
+## Prerequisites
 
 The application communicates with the HMLR data API (which uses Sapi-NT) to
 provide the data to be displayed. The actual API location is specified by the
@@ -45,7 +43,7 @@ To use a credential helper for a specific ECR registry, create a
 The local application can then connect to the triple store via the `data-api`
 service.
 
-### Running the API
+## Running the API
 
 The easiest way to do this is via a local docker container. The `data-api` image
 can be built from [lr-data-api
