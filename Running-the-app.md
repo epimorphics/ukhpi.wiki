@@ -1,6 +1,4 @@
-## Running the app
-
-### Installing dependencies
+## Installing dependencies
 
 The app currently depends on Ruby version 2.6.x. The actual version is specified
 in the `.ruby-version` file, which can be used with
@@ -18,7 +16,7 @@ bundle install
 yarn install
 ```
 
-### Running it locally
+## Running it locally
 
 Assuming the `Data API` is running on `http://localhost:8888` (the default), to
 start the app locally:
@@ -39,7 +37,7 @@ And then visit <http://localhost:3002/app/ukhpi>.
 
 N.B. The default for `RAILS_ENV` is `production` if omitted.
 
-### As a Docker image
+## As a Docker image
 
 It can be useful to check the compiled Docker image, that will be run by the
 production installation, locally yourself. Assuming you have the `Data API`
@@ -77,7 +75,7 @@ above. i.e.
 export SECRET_KEY_BASE=$(./bin/rails secret)
 ```
 
-### Development and Production mode differences
+## Development and Production mode differences
 
 Applications running in `development` mode default to not use a sub-directory to
 aid stand-alone development.
@@ -93,7 +91,7 @@ If need be, `config.relative_url_root` may by overridden by means of the
 `RAILS_RELATIVE_URL_ROOT` environment variable, althought this could also
 require rebuilding the assets or docker image when running inside docker.
 
-### Running the complete HMLR suite locally
+## Running the complete HMLR suite locally
 
 Then entire HLMR suite of applications can be run locally as individual rails
 servers in `development` mode as noted
