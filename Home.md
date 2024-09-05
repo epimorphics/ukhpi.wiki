@@ -18,7 +18,7 @@ License](https://www.nationalarchives.gov.uk/doc/open-government-licence/version
 
 ## Table of Contents
 - [Additional Information](https://github.com/epimorphics/ukhpi/wiki/Additional-Information)
-  * [[Coding standards](https://github.com/epimorphics/ukhpi/wiki/Additional-Information#coding-standards)
+  * [Coding standards](https://github.com/epimorphics/ukhpi/wiki/Additional-Information#coding-standards)
   * [Tests](https://github.com/epimorphics/ukhpi/wiki/Additional-Information#tests)
   * [Runtime Configuration environment variables](https://github.com/epimorphics/ukhpi/wiki/Additional-Information#runtime-configuration-environment-variables)
   * [Issues](https://github.com/epimorphics/ukhpi/wiki/Additional-Information#issues)
