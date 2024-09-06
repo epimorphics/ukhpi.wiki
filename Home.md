@@ -19,7 +19,7 @@ License](https://www.nationalarchives.gov.uk/doc/open-government-licence/version
 ## Operator Notes
 TODO
 
-## Table of Contents for Developer Notes
+## Developer Notes
 - [Additional Information](https://github.com/epimorphics/ukhpi/wiki/Additional-Information)
   * [Coding standards](https://github.com/epimorphics/ukhpi/wiki/Additional-Information#coding-standards)
   * [Tests](https://github.com/epimorphics/ukhpi/wiki/Additional-Information#tests)
