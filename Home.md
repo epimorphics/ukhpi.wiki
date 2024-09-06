@@ -16,7 +16,10 @@ Code in this repository is open-source under the MIT license. The UKHPI data
 itself is freely available under the terms of the [Open Government
 License](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)
 
-## Table of Contents
+## Operator Notes
+TODO
+
+## Table of Contents for Developer Notes
 - [Additional Information](https://github.com/epimorphics/ukhpi/wiki/Additional-Information)
   * [Coding standards](https://github.com/epimorphics/ukhpi/wiki/Additional-Information#coding-standards)
   * [Tests](https://github.com/epimorphics/ukhpi/wiki/Additional-Information#tests)
