@@ -48,6 +48,12 @@ application:
 - `internal_application_error` (counter) Unexpected events and internal error
   count, labelled by message
 - `memory_used_mb` (gauge) Process memory usage in megabytes
+- `process_threads` (gauge) The number of currently threads, labelled by status:
+   - "aborting": If this thread is aborting
+   - "sleep": Returned if this thread is sleeping or waiting on I/O 
+   - "run": When this thread is executing
+   - "false": When this thread is terminated normally
+   - "nil": If the thread is terminated with an exception  
 - `api_response_times` (histogram) Histogram of response times of successful API
   calls.
 
