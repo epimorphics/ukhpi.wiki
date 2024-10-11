@@ -32,7 +32,7 @@ application:
 |                            | This is handled automatically when starting a docker container, or the `server` `make` target | |
 | `SENTRY_API_KEY`           | The Data Source Name (DSN) for sending reports to the Sentry account                   | None                       |
 
-### Prometheus monitoring
+### Prometheus Metrics
 
 [Prometheus](https://prometheus.io) is set up to provide metrics on the
 `/metrics` endpoint. The following metrics are recorded:
@@ -57,7 +57,31 @@ application:
 - `api_response_times` (histogram) Histogram of response times of successful API
   calls.
 
+
+## Developer Notes
+
 Internally, we use ActiveSupport Notifications to emit events which are
+monitored and collected by the Prometheus store. Relevant pieces of the app
+include:
+
+- `config/initializers/prometheus.rb` Defines the Prometheus counters that the
+  app knows about, and registers them in the metrics store (see above)
+- `config/initializers/load_notification_subscribers.rb` Some boiler-plate code
+  to ensure that all of the notification subscribers are loaded when the app
+  starts
+- `app/subscribers` Folder where the subscribers to the known ActiveSupport
+  notifications are defined. This is where the transform from
+  `ActiveSupport::Notification` to Prometheus counter or gauge is performed.
+
+In addition to the metrics we define, there is a collection of standard metrics
+provided automatically by the [Ruby Prometheus
+client](https://github.com/prometheus/client_ruby)
+
+To test Prometheus when developing locally, there needs to be a Prometheus
+server running. Tip for Linux users: do not install the Prometheus apt package.
+This starts a locally running daemon with a pre-defined configuration, which is
+useful when monitoring the machine on which the server is running. A better
+approach for testing Prometheus is toInternally, we use ActiveSupport Notifications to emit events which are
 monitored and collected by the Prometheus store. Relevant pieces of the app
 include:
 
@@ -80,6 +104,8 @@ This starts a locally running daemon with a pre-defined configuration, which is
 useful when monitoring the machine on which the server is running. A better
 approach for testing Prometheus is to
 [download](https://prometheus.io/download/) the server package and run it
+locally, with a suitable configuration. A basic confi
+[download](https://prometheus.io/download/) the server package and run it
 locally, with a suitable configuration. A basic config for monitoring a Rails
 application is provided in `test/prometheus/dev.yml`.
 
@@ -94,7 +120,6 @@ Using this approach, and assuming you install your local copy of Prometheus into
 
 Something roughly equivalent should be possible on Windows and Mac as well.
 
-## Developer Notes
 - [Additional Information](https://github.com/epimorphics/ukhpi/wiki/Additional-Information)
   * [Coding standards](https://github.com/epimorphics/ukhpi/wiki/Additional-Information#coding-standards)
   * [Tests](https://github.com/epimorphics/ukhpi/wiki/Additional-Information#tests)
